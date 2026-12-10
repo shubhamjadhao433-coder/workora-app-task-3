@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Daily Ticks</title>
+    <meta name="description" content="A habit tracker with two screens: daily ticks, streaks, and seven-day progress." />
+    <meta property="og:title" content="Daily Ticks" />
+    <meta property="og:description" content="A habit tracker with two screens: daily ticks, streaks, and seven-day progress." />
+    <style>
+      html, body, #root {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        background-color: #eef4f0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      }
+      #root {
+        display: flex;
+        justify-content: center;
+      }
+      .app-shell {
+        width: 100%;
+        max-width: 480px;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        background-color: #f4f8f5;
+        box-shadow: 0 0 32px rgba(20, 60, 38, 0.08);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      if (typeof global === 'undefined') {
+        window.global = window.globalThis;
+      }
+    </script>
+    <script type="module" src="/web-entry.jsx"></script>
+  </body>
+</html>

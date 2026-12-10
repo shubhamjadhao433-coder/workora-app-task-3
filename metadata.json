@@ -1,0 +1,5 @@
+{
+  "name": "Daily Ticks",
+  "description": "A habit tracker with two screens: daily ticks, streaks, and seven-day progress.",
+  "requestFramePermissions": []
+}
